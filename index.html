@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>عرض تصميم ثلاثي الأبعاد - منازل حديثة ومنازل فخارية</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="ui">
+    <h1>عرض ثلاثي الأبعاد: منازل حديثة وبيوت فخارية</h1>
+    <div class="controls">
+      <button id="btn-modern">المنازل الحديثة</button>
+      <button id="btn-clay">المنازل الفخارية القديمة</button>
+      <button id="btn-toggle-day">تبديل نهاري/ليلي</button>
+      <button id="btn-reset">إعادة الكاميرا</button>
+    </div>
+    <p class="note">قم بالسحب لتحريك، قم بالتكبير/التصغير بالعجلة. الموقع يعمل دون تثبيت إضافي؛ يستخدم Three.js عبر CDN.</p>
+  </div>
+  <div id="canvas-container"></div>
+
+  <!-- Three.js and OrbitControls from CDN -->
+  <script src="https://unpkg.com/three@0.154.0/build/three.min.js"></script>
+  <script src="https://unpkg.com/three@0.154.0/examples/js/controls/OrbitControls.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
